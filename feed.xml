@@ -4,7 +4,13 @@
     <title>EAS Consulting Group Blog</title>
     <link>https://easconsultinggroup.com/eas-blog/</link>
     <description>Unofficial RSS feed generated from the EAS Consulting Group blog page.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 07:21:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:03:56 +0000</lastBuildDate>
+<item>
+      <title>Understanding Mexico’s NOM-051 Labeling Requirements</title>
+      <link>https://easconsultinggroup.com/nom-51/</link>
+      <guid isPermaLink="true">https://easconsultinggroup.com/nom-51/</guid>
+      <pubDate>Tue, 01 Dec 2026 18:26:43 +0000</pubDate>
+    </item>
 <item>
       <title>Understanding FDA Registrations and the Role of Your US Agent</title>
       <link>https://easconsultinggroup.com/understanding-the-role-of-your-us-agent/</link>
@@ -178,12 +184,6 @@
       <link>https://easconsultinggroup.com/fda-updates-2026-human-foods-program-guidance-agenda/</link>
       <guid isPermaLink="true">https://easconsultinggroup.com/fda-updates-2026-human-foods-program-guidance-agenda/</guid>
       <pubDate>Tue, 30 Jun 2026 20:31:38 +0000</pubDate>
-    </item>
-<item>
-      <title>When AI Isn’t Enough: Human Expertise Remains Essential in Regulatory Affairs</title>
-      <link>https://easconsultinggroup.com/when-ai-isnt-enough-human-expertise-remains-essential-in-regulatory-affairs/</link>
-      <guid isPermaLink="true">https://easconsultinggroup.com/when-ai-isnt-enough-human-expertise-remains-essential-in-regulatory-affairs/</guid>
-      <pubDate>Tue, 30 Jun 2026 19:45:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
