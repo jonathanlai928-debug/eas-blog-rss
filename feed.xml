@@ -4,7 +4,13 @@
     <title>EAS Consulting Group Blog</title>
     <link>https://easconsultinggroup.com/eas-blog/</link>
     <description>Unofficial RSS feed generated from the EAS Consulting Group blog page.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 15:28:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:10:07 +0000</lastBuildDate>
+<item>
+      <title>Drug and Device Corner 2026 December</title>
+      <link>https://easconsultinggroup.com/drug-and-device-corner-2026-december/</link>
+      <guid isPermaLink="true">https://easconsultinggroup.com/drug-and-device-corner-2026-december/</guid>
+      <pubDate>Fri, 18 Dec 2026 16:43:02 +0000</pubDate>
+    </item>
 <item>
       <title>FDA Issues Draft Guidance on Drug Stability Testing and Associated Labeling Statements</title>
       <link>https://easconsultinggroup.com/fda-drug-stability-testing-guidance/</link>
@@ -178,12 +184,6 @@
       <link>https://easconsultinggroup.com/drug-and-device-corner-2026-july/</link>
       <guid isPermaLink="true">https://easconsultinggroup.com/drug-and-device-corner-2026-july/</guid>
       <pubDate>Mon, 27 Jul 2026 17:44:36 +0000</pubDate>
-    </item>
-<item>
-      <title>FDA Rolls Out New Features in CTP Portal NextGen to Enhance Application Submission Process</title>
-      <link>https://easconsultinggroup.com/fda-rolls-out-new-features-in-ctp-portal-nextgen-to-enhance-application-submission-process/</link>
-      <guid isPermaLink="true">https://easconsultinggroup.com/fda-rolls-out-new-features-in-ctp-portal-nextgen-to-enhance-application-submission-process/</guid>
-      <pubDate>Fri, 17 Jul 2026 17:39:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
